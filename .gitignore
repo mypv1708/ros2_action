@@ -1,0 +1,37 @@
+# --- ROS2 build artifacts ---
+/build/
+/install/
+/log/
+
+# --- Python specific ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.eggs/
+*.pytest_cache/
+
+# --- VSCode & editor configs ---
+.vscode/
+.idea/
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- CMake & colcon cache ---
+CMakeFiles/
+CMakeCache.txt
+colcon_cd.sh
+colcon_command_prefix_setup.sh
+colcon_environment_hook/
+colcon_local_setup.sh
+colcon_output/
+*.log
+
+# --- Misc ---
+*.swp
+*.bak
+*.tmp
+*.old
